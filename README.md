@@ -6,6 +6,28 @@ React + TypeScript + Vite + Tailwind CSS로 만든 모바일 우선 웹앱입니
 > **현재 상태**: 화면은 브라우저 저장소(목업 데이터)로 동작합니다.
 > 백엔드(Supabase) 연결 작업을 진행 중이며, 연결이 끝나면 아래 환경 변수를 사용합니다.
 
+🔗 배포: https://moapop-frontend.vercel.app
+
+## 화면
+
+**찾기** · 지금 제보가 많은 팝업을 보고, 이름으로 검색해 상세 정보와 판매 굿즈를 확인합니다.
+
+| 홈 · 실시간 제보 TOP3 | 팝업 검색 | 팝업 상세 |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-home.jpg" width="240" alt="홈: 최근 24시간 제보가 많은 팝업 TOP3"> | <img src="docs/screenshots/02-search.jpg" width="240" alt="팝업 이름 검색 결과"> | <img src="docs/screenshots/03-popup-detail.jpg" width="240" alt="팝업 상세: 장소, 기간, 운영 시간, 판매 굿즈"> |
+
+**확인** · 굿즈별 재고 상태(여유 · 소진 임박 · 품절)를 보고, 팝업 반경 500m 안에서 현장 인증을 합니다.
+
+| 실시간 재고 현황 | 현장 인증 | 인증 완료 |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/04-stock.jpg" width="240" alt="굿즈별 재고 상태와 제보 수"> | <img src="docs/screenshots/05-verify.jpg" width="240" alt="현재 위치 확인: 팝업 반경 500m 안에 있어야 함"> | <img src="docs/screenshots/06-verified.jpg" width="240" alt="인증 완료: 2시간 동안 제보 가능"> |
+
+**제보** · 인증한 사람만 2시간 동안 재고 상태를 제보하고, 제보할 때마다 포인트와 칭호가 쌓입니다.
+
+| 재고 제보 | 제보 완료 +10P | 마이페이지 · 모덕우 칭호 |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/07-report.jpg" width="240" alt="재고 상태 제보: 소진 임박 또는 품절 선택"> | <img src="docs/screenshots/08-report-done.jpg" width="240" alt="제보 완료 토스트: +10P"> | <img src="docs/screenshots/09-mypage.jpg" width="240" alt="마이페이지: 포인트, 칭호 단계, 제보·인증 이력"> |
+
 ## 로컬 실행
 
 필요한 것: Node.js(LTS 권장)
